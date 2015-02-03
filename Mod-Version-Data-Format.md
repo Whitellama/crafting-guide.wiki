@@ -3,7 +3,7 @@ The ModVersion file format is a very simple command-based language which is very
 ## Example
 
 ```yaml
-schema: 2
+schema: 1
 
 group: Storage
 
