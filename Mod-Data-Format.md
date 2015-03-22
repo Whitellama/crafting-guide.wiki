@@ -70,4 +70,4 @@ Each line of the file should usually contain a single command. Each command has 
 
   Multiple versions may be specified, and if so, they should be listed with the most recent first.
 
-  For each version listed, a subdirectory should exist with exactly the same name containing a [[Mod Version Data Format]]).
+  For each version listed, a subdirectory should exist with exactly the same name containing a [[Mod Version Data Format]].
