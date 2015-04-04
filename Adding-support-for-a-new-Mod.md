@@ -8,13 +8,13 @@ Create a fork of this repo in which to make your changes.  If you're not sure ho
 
 Crafting Guide comes with a number of different command-line scripts for processing data and testing.  You'll need to get your machine set up with a few command-line tools to run them before you can begin.  Start by downloading [Node.js](http://nodejs.org/download/) for your OS and installing it.  Next, open a terminal and navigate to your new local repo.  Run the following commands to get the rest of the tools you need and build everything locally.
 ```bash
-sudo npm install -g coffeescript
+sudo npm install -g coffee-script
 npm install
 grunt clean build
 ./scripts/server
 ```
 
-At this point, you have a local server running the CraftingGuide website running at [http://localhost:8000]
+At this point, you'll have a local server running the CraftingGuide website at [http://localhost:8000]
 (http://localhost:8000).  As you work with your mod, you should verify your work on your local website.
 
 ## 3. Create a new directory
