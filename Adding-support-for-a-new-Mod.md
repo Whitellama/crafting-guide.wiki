@@ -41,7 +41,7 @@ Create the mod's overall data file by following the [Mod Data Format](https://gi
 
 Next is the hard part.  From the last step, you should have a `mod-version.cg` in your Mod's current version directory.  Now, for each item whose image you exported, follow the [Mod Version Data Format](https://github.com/andrewminer/crafting-guide/wiki/Mod-Version-Data-Format) reference to enter all the groups, items, recipes, and other information needed to describe your mod.
 
-Be sure to test frequently using the `./script/verify` script included in the repo.
+Be sure to test frequently using the `grunt test` command.
 
 ## 7. Test Locally
 
