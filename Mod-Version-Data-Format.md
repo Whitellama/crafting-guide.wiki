@@ -1,8 +1,6 @@
 The ModVersion file format is a very simple command-based language which is very similar to [YAML](http://www.yaml.org).  There are commands for entering all various kinds of data needed to describe the items and recipes for those items which belong to a specific version of a mod.  Most commands are optional, and can be entered in any order. Anywhere this isn't true will be called out below.
 
-ModVersion files are expected to be named `mod-version.cg` and appear within a directory named according to the specific version it represents (e.g., "6.2.6") which itself appears within a directory for the mod itself.  See [Mod Data Format](https://github.com/andrewminer/crafting-guide/wiki/Mod-Data-Format) for further details.
-
-Each mod version directory should also contain an `images` subdirectory which contains an image file for each item described by the mod version.  These images may be obtained as described in [Adding Support for a New Mod](https://github.com/andrewminer/crafting-guide/wiki/Adding-support-for-a-new-Mod).
+ModVersion files are expected to be named `mod-version.cg` and appear within a directory named according to the specific version it represents (e.g., "6.2.6") which itself appears within the mod's `versions`  directory. For example: `./data/<mod_slug>/versions/6.2.6/mod-version.cg`.  See the bottom of [Mod Data Format](https://github.com/andrewminer/crafting-guide/wiki/Mod-Data-Format) for further details.
 
 ## Example
 
@@ -48,12 +46,10 @@ group: Circuits
 
 Each line of the file should usually contain a single command. Each command has the format: `<command>: <arg>, <arg>, ...`.  All of the available commands are described below.  Multiple commands may be listed on the same line by separating them with `;` characters.  Comments are entered using the `#` character, which can itself be escaped if you need to use it in an item name.  Blank lines are ignored.  Whitespace is generally irrelevant outside item names, but following the conventions described above makes things easier.
 
-You can check your file for errors by running the `./scripts/verify <file>` command on your file.  This examine the file and print out any errors.  If no errors are found, there is no output.  While working on a data file, it is often handy to use the UNIX `watch` command to provide continuous feedback: `watch ./script/verify <file>`.
-
 You can pretty-print a data file using the `./scripts/reformat <file> (<output>|-)?` command.  This will 
 correct indentation, alphabetize items, and generally clean things up.  Omitting the second argument will reformat the given file in place.  Providing a `-` as the second argument will print the reformatted file to `stdout` without actually modifying the original.
 
-Please be sure to use these two commands prior to submitting a pull request for a new data file!
+Please be sure to use this command prior to submitting a pull request for a new data file!
 
 ## Command Reference
 

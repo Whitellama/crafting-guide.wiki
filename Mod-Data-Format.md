@@ -1,13 +1,13 @@
 The Mod file format is a very simple command-based language which is very similar to [YAML](http://www.yaml.org).  There are commands for entering all various kinds of data needed to describe a mod and what versions are supported.  Most commands are optional, and can be entered in any order. Anywhere this isn't true will be called out below.
 
-Each mod data file is stored in its own directory under `/static/data`.  The directory should be named using the Mod's slug name (see: [[About Slugs]]), and contain a file named `mod.cg` using the format described later on this page.
+Each mod data file is stored in its own directory under `./data/`.  The directory should be named using the Mod's slug name (see: [[About Slugs]]), and contain a file named `mod.cg` using the format described later on this page.
 
-Each mod should also have its own directory under `/static/browse`. This directory should contain:
+The mod's directory should also contain:
 
 * a 160x160 `icon.png` file used to represent the mod in various places on the site
 * (optional) a `tutorials` directory.  See [[Tutorial Data Format]] for details.
-* a directory for each item (named using the item's slug).  Each directory should have a 48x48 
-    `icon.png` file for that item. See [[Mod Version Data Format]] for details.
+* a directory named `items` containing a subdirectory for each item named using the item's slug.  Each item directory should have a 48x48 
+    `icon.png` file for that item. This should be automatically generated after running `./scripts/convert-nei-dump`, as described in [[Adding support for a new Mod]].
 
 ## Example
 
@@ -77,4 +77,4 @@ Each line of the file should usually contain a single command. Each command has 
 
   Multiple versions may be specified, and if so, they should be listed with the most recent first.
 
-  For each version listed, a subdirectory should exist under `/static/data/<mod_slug>/<version>` containing a `mod-version.cg` file. See [[Mod Version Data Format]] for details on this file's format.
+  For each version listed, a directory `./data/<mod_slug>/versions/<version>` should exist  containing a `mod-version.cg` file. See [[Mod Version Data Format]] for details on this file's format.
